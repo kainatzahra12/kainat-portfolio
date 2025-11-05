@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body style="font-family: 'Times New Roman', Times, serif; ">
+  <nav class="navbar navbar-expand-lg bg-body-tertiary  shadow-navbar">
+    <div class="container-fluid">
+      <p class="navbar-brand">Kainat zahra</p>
+       <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Kainat zahra</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="#portfolio">portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="#contact">contact</a>
+            </li>
+           
+           
+            <!-- <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>-->
+        </ul> 
+   <!-- <form class="d-flex me-2" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form> -->
+        
+        </div>
+        
+      </div>
+      
+      <!-- <a href="#" class="login-btn me-lg-2">login</a> -->
+       
+       
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+     
+    </div>
+  </nav>
+  
+
+ 
+       
+
+<!-- Hero Section -->
+<section class="hero-section" id="home">
+  <div class="hero-container">
+    <!-- particles.js container --> 
+ <div id="particles-js" style="z-index: -1;"></div> <div class="count-particles"> <span class="js-count-particles"></span> </div> 
+       
+    <!-- Left: Text -->
+    <div class="hero-text">
+      <span class="main">Hello I'm</span><br>
+      <h2 class="name">Kainat Zahra</h2>
+       <h2 id="element" style="display: inline-block;"></h2>
+
+      <p class="section-text">
+        A passionate developer crafting modern web experiences.<br>
+        Turning ideas into interactive digital solutions.<br>
+        Specialized in building responsive and user-friendly websites.
+      </p>
+
+      <a href="assets/resume.pdf" download="Kainat_Zahra_CV.pdf" class="btn btn-secondary">
+        <i class="fa-solid fa-download"></i> Download Resume
+      </a>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="hero-image">
+      <img src="images/profile-removebg-preview (1).png" id="mainimg" alt="Kainat Zahra">
+    </div>
+  </div>
+</section>
+
+<button id="darkModeToggle" class="btn btn-outline-secondary">
+  <i id="themeIcon" class="bi bi-moon-fill"></i>
+</button>
+
+<div class="about" id="about">
+
+<h2>About <span class="highlight">Me</span></h2>
+ <img src="images/profile-removebg-preview (1).png" id="aboutimg" alt="">
+  <p class="aboutpara">I am a passionate Full-Stack Web Developer with a strong focus on Backend Development using PHP, Laravel, and MySQL. I enjoy building secure, scalable, and efficient applications that solve real-world problems.
+
+On the Frontend, I work with HTML, CSS, JavaScript, and Bootstrap to create responsive, user-friendly, and modern interfaces that enhance user experience.
+
+I love transforming ideas into functional digital solutions, ensuring both the logic behind the system and the visual design work seamlessly together.</p>
+
+</div>
+
+<div class="skills">
+  <h2>My Skills</h2>
+
+  <div class="skill">
+    <span>PHP</span>
+    <div class="progress">
+      <div class="progress-bar" style="width: 90%;">90%</div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <span>Laravel</span>
+    <div class="progress">
+      <div class="progress-bar" style="width: 80%;">80%</div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <span>MySQL</span>
+    <div class="progress">
+      <div class="progress-bar" style="width: 85%;">85%</div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <span>Frontend (HTML, CSS, JS)</span>
+    <div class="progress">
+      <div class="progress-bar" style="width: 75%;">75%</div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<section class="education" id="education">
+  <h2>My <span>Education</span></h2>
+  <div class="timeline">
+    
+    <div class="timeline-item">
+      <div class="timeline-content">
+        <h3>Bachelor in Software Engineering</h3>
+        <span class="date">2026 – present</span>
+        <p>Virtual University Of Pakistan</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-content">
+        <h3>Higher Diploma in Software Engineering</h3>
+        <span class="date">2024 - present</span>
+        <p>Aptech Computer Learning –  Learning advanced concepts in full-stack web development, Laravel, PHP, and modern frontend technologies.</p>
+      </div>
+    </div>
+
+    <!-- <div class="timeline-item">
+      <div class="timeline-content">
+        <h3>Matriculation (Science)</h3>
+        <span class="date">2015 - 2017</span>
+        <p>Government School – Science subjects with strong foundation in Mathematics.</p>
+      </div>
+    </div> -->
+
+  </div>
+
+</section>
+
+
+
+
+<div class="portfolio" id="portfolio">
+  <h2 style="font-weight: bold; text-align: center;">My <span style="color: rgb(5, 94, 136); font-weight: bold;">Portfolio</span></h2>
+  <br>
+  </div>
+
+   <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button class="active" onclick="filterItems('all')">All</button>
+    <button onclick="filterItems('web')">Frontend</button>
+    <button onclick="filterItems('laravel')">Laravel</button>
+  
+  </div>
+
+ 
+
+<!-- Portfolio Items -->
+<div class="portfolio">
+  
+
+
+<div class="item laravel">
+  <div class="card">
+    <img src="images/Capture.PNG" alt="Pet Care Management System">
+    <div class="card-content">
+      <h3>Pet Care Management System</h3>
+      <p>A full-featured Pet Care and Adoption Management System built with Laravel and MySQL. It allows users to register pets, request adoptions, book vet appointments, and manage shelters with role-based dashboards for Admin, Vet, and Pet Owners.</p>
+      <div class="buttons">
+        <a href="https://github.com/kainatzahra12/laravel-petcare-project.git" target="_blank" class="btn">View on GitHub</a>
+        <!-- Optional: If live demo hosted -->
+        <!-- <a href="https://your-live-link.com" target="_blank" class="btn btn-secondary">Live Demo</a> -->
+      </div>
+    </div>
+  </div>
+</div>
+<div class="item web">
+  <div class="card">
+    <img src="images/portfolio.PNG" alt="portfolio">
+    <div class="card-content">
+      <h3>Portfolio Website</h3>
+      <p>A fully responsive and modern portfolio website built with HTML, CSS, and JavaScript, featuring dark/light mode toggle, smooth animations, and project showcase.</p>
+      <div class="buttons">
+        <a href="https://github.com/kainatzahra12/laravel-petcare-project.git" target="_blank" class="btn">View on GitHub</a>
+        <!-- Optional: If live demo hosted -->
+        <!-- <a href="https://your-live-link.com" target="_blank" class="btn btn-secondary">Live Demo</a> -->
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+   <div class="contact-section" id="contact">
+     <h2 style="text-align: center;margin:20px;" >Get in Touch</h2>
+     <h5 style="text-align: center;margin:20px;" >Let’s build something amazing together</h5>
+    <div class="row contact-box">
+      
+      <!-- Left Side (Contact Info) -->
+      <div class="col-md-5 contact-left">
+        <h3>Contact Info</h3>
+        <div class="info-item">
+          <i class="bi bi-geo-alt-fill"></i>
+          <p>Karachi,Pakistan</p>
+        </div>
+        <div class="info-item">
+          <i class="bi bi-envelope-fill"></i>
+          <p>kainatzahra105@gmail.com</p>
+        </div>
+        <!-- <div class="info-item">
+          <i class="bi bi-telephone-fill"></i>
+          <p>+92 300 1234567</p>
+        </div> -->
+        <!-- <div class="info-item">
+          <i class="bi bi-globe"></i>
+          <p>www.yourportfolio.com</p>
+        </div> -->
+      </div>
+              
+      <!-- Right Side (Form) -->
+      <div class="col-md-7 contact-right">
+       
+        <form action="contact.php" method="POST">
+          <div class="mb-3">
+            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="mb-3">
+            <input type="text" name="subject" class="form-control" placeholder="Subject">
+          </div>
+          <div class="mb-3">
+            <textarea name="message" rows="5" class="form-control" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-custom">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+
+
+
+
+<footer class="footer bg-light text-center py-1 mt-5 border-top">
+  <div class="container">
+    <p class="mb-5" style="font-size: 18px; ">© 2025 Kainat Zahra. All rights reserved.</p>
+    <div class="mb-5 " style="font-size: 18px; ">
+      <a href="#home" class="text-decoration-none mx-2 fw-bold text-dark">Home</a>
+      <a href="#about" class="text-decoration-none mx-2 fw-bold text-dark">About</a>
+      <a href="#education" class="text-decoration-none mx-2 fw-bold text-dark">Education</a>
+      <a href="#portfolio" class="text-decoration-none mx-2 fw-bold text-dark">Portfolio</a>
+      <a href="#contact" class="text-decoration-none mx-2 fw-bold text-dark">Contact</a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Font Awesome (icons ke liye) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+
+
+
+
+
+
+
+<!-- particles.js lib - https://github.com/VincentGarreau/particles.js --> <script src="http://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script> <!-- stats.js lib --> <script src="http://threejs.org/examples/js/libs/stats.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+<script>
+    var typed = new Typed('#element', {
+      strings: ['<i>Frontend Developer</i> .', ' php Laravel Developer.','Full Stack Developer'],
+      typeSpeed: 100,      // typing speed
+    backSpeed: 60,       // deleting speed
+    backDelay: 1000,     // wait before deleting
+    loop: true           // repeat forever
+    });
+  </script>
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/three@0.156.1/build/three.min.js"></script> -->
+<script>
+particlesJS("particles-js", {"particles":{"number":{"value":80,"density":{"enable":true,"value_area":800}},"color":{"value":"#0f8771"},"shape":{"type":"circle","stroke":{"width":0,"color":"#000000"},"polygon":{"nb_sides":5},"image":{"src":"img/github.svg","width":100,"height":100}},"opacity":{"value":0.5,"random":false,"anim":{"enable":false,"speed":1,"opacity_min":0.1,"sync":false}},"size":{"value":3,"random":true,"anim":{"enable":false,"speed":40,"size_min":0.1,"sync":false}},"line_linked":{"enable":true,"distance":150,"color":"#ffffff","opacity":0.4,"width":1},"move":{"enable":true,"speed":6.313181133058181,"direction":"none","random":false,"straight":false,"out_mode":"out","bounce":false,"attract":{"enable":false,"rotateX":600,"rotateY":1200}}},"interactivity":{"detect_on":"canvas","events":{"onhover":{"enable":true,"mode":"repulse"},"onclick":{"enable":true,"mode":"push"},"resize":true},"modes":{"grab":{"distance":400,"line_linked":{"opacity":1}},"bubble":{"distance":400,"size":40,"duration":2,"opacity":8,"speed":3},"repulse":{"distance":200,"duration":0.4},"push":{"particles_nb":4},"remove":{"particles_nb":2}}},"retina_detect":true});var count_particles, stats, update; stats = new Stats; stats.setMode(0); stats.domElement.style.position = 'absolute'; stats.domElement.style.left = '0px'; stats.domElement.style.top = '0px'; document.body.appendChild(stats.domElement); count_particles = document.querySelector('.js-count-particles'); update = function() { stats.begin(); stats.end(); if (window.pJSDom[0].pJS.particles && window.pJSDom[0].pJS.particles.array) { count_particles.innerText = window.pJSDom[0].pJS.particles.array.length; } requestAnimationFrame(update); }; requestAnimationFrame(update);;
+
+</script>
+
+ <script>
+  function filterItems(category) {
+    let items = document.querySelectorAll('.item');
+    let buttons = document.querySelectorAll('.filter-buttons button');
+
+    buttons.forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+
+    items.forEach(item => {
+      if (category === 'all' || item.classList.contains(category)) {
+        item.classList.remove('hidden');
+      } else {
+        item.classList.add('hidden');
+      }
+    });
+  }
+</script>
+
+<script>
+const toggleBtn = document.getElementById("darkModeToggle");
+const themeIcon = document.getElementById("themeIcon");
+
+// Pehle check karo localStorage me theme save hai ya nahi
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark-mode");
+  themeIcon.classList.replace("bi-moon-fill", "bi-sun-fill");
+}
+
+// Toggle click par dark mode on/off
+toggleBtn.addEventListener("click", () => {
+  document.body.classList.toggle("dark-mode");
+
+  if (document.body.classList.contains("dark-mode")) {
+    themeIcon.classList.replace("bi-moon-fill", "bi-sun-fill"); // 🌞
+    localStorage.setItem("theme", "dark");
+  } else {
+    themeIcon.classList.replace("bi-sun-fill", "bi-moon-fill"); // 🌙
+    localStorage.setItem("theme", "light");
+  }
+});
+</script>
+
+
+
+</body>
+
+
+</html>
